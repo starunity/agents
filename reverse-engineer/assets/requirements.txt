@@ -1,0 +1,12 @@
+pyghidra
+java-stubs-converted-strings
+r2pipe
+pwntools
+z3-solver
+capstone
+keystone-engine
+unicorn
+angr
+lief
+
+# triton-library source code installed
